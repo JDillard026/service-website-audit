@@ -39,7 +39,7 @@ form.addEventListener('submit', (event) => {
       `Notes:\n${data.notes || ''}`
   );
 
-  const targetEmail = 'YOUR_EMAIL_HERE@example.com';
+  const targetEmail = 'developer@lifecommandhq.com';
   window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
-  showToast('Your email app should open with the audit request filled out. Replace YOUR_EMAIL_HERE in script.js before publishing.');
+  showToast('Your email app should open with the audit request filled out. Send it and I’ll review your website.');
 });
